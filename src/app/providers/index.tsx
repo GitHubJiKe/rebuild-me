@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react'
-import { BrowserRouter } from 'react-router'
+import { HashRouter } from 'react-router'
 
 export function AppProvider({ children }: { children: ReactNode }) {
   return (
-    <BrowserRouter>
+    <HashRouter>
       {children}
-    </BrowserRouter>
+    </HashRouter>
   )
 }
